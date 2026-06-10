@@ -1,0 +1,8 @@
+Arduino IDE Library Manager requirements:
+
+1. Adafruit BME680 Library
+2. Adafruit Unified Sensor
+
+Notes:
+- "Wire" and "Arduino.h" are built into the ESP32 Arduino core, no separate install needed.
+- PMS5003 data is parsed manually in the code file, so no extra PMS library is required.
